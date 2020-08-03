@@ -11,4 +11,4 @@ Please ensure that the only changes in that branch are those needed for the patc
 
 **Note:** these external patches are user-submitted content, and the authors of dwl cannot monitor them.  Please download and review a patch before using it!
 
-* [toggle-layout-immediately](https://github.com/djpohly/dwl/compare/master...guidocella:toggle-layout-immediately.patch): configure a default "previous" layout for `view(0)` to switch back to
+* [toggle-layout-immediately](https://github.com/djpohly/dwl/compare/master...guidocella:toggle-layout-immediately.patch): configure a default "previous" layout for `setlayout({0})` to switch back to
