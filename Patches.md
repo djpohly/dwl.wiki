@@ -1,0 +1,14 @@
+As with dwm, community patch contributions are heartily welcomed!  If you have a customization that others may appreciate, or a useful enhancement which doesn't quite fit into the trim-and-tidy philosophy of dwl, please post it here!  Implement your modifications as a public GitHub branch (multiple commits are OK), then copy-and-paste the following Markdown into the list below, replacing each all-caps placeholder with the appropriate information:
+
+```markdown
+* [PATCHNAME](https://github.com/djpohly/dwl/compare/master...YOURUSERNAME:BRANCH.patch): SUMMARY
+```
+
+Please ensure that the only changes in that branch are those needed for the patch; do not include multiple patches, personal changes to `config.h`, etc.
+
+
+## Patches
+
+**Note:** these external patches are user-submitted content, and the authors of dwl cannot monitor them.  Please download and review a patch before using it!
+
+* [toggle-layout-immediately](https://github.com/djpohly/dwl/compare/master...guidocella:toggle-layout-immediately.patch): configure a default "previous" layout for `view(0)` to switch back to
