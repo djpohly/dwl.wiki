@@ -1,1 +1,1 @@
-Welcome to the dwl wiki!
+Welcome to dwl!  Check out our [user-contributed patches](https://github.com/djpohly/dwl/wiki/Patches).
