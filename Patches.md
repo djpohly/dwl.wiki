@@ -35,7 +35,7 @@ Please ensure that the only changes in that branch are those needed for the patc
 * [numlock/capslock](https://github.com/djpohly/dwl/compare/main...Sevz17:numlock/capslock.patch): Allows to activate numlock or capslock at startup
 * [output-power-management](https://github.com/djpohly/dwl/compare/main...guidocella:output-power-management.patch): Implement the output-power-management protocol. I don't know what this is used by, but here it is in case you need it
 * [pertag](https://github.com/djpohly/dwl/compare/main...guidocella:pertag.patch): A very slightly modified version of dwm's pertag patch (updated version of https://github.com/djpohly/dwl/compare/main...Bonicgamer:pertag.patch)
-* [pointerConstraints](https://github.com/djpohly/dwl/compare/main...PalanixYT:main.patch): basic pointer constraints | Updated 30.6.2021 (Thanks to Bonicgamer for the implementation of pointer constraints)
+* [pointerConstraints](https://github.com/djpohly/dwl/compare/main...PalanixYT:pointerconstrain.patch): basic pointer constraints | Updated 30.6.2021 (Thanks to Bonicgamer for the implementation of pointer constraints)
 * [push](https://github.com/djpohly/dwl/compare/wlroots-next...djpohly:push.patch): Adds functions `pushup` and `pushdown` to move windows within the tiling order ([original dwm patch](https://dwm.suckless.org/patches/push/))
 * [restoreTiling](https://github.com/djpohly/dwl/compare/main...Stivvo:restoreTiling.patch): All floating windows become tiling when switching to a different layout (mod+t, mod+m...)
 * [shiftview](https://github.com/djpohly/dwl/compare/main...guidocella:shiftview.patch): Cycle through tags
