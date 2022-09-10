@@ -30,7 +30,6 @@ Please ensure that the only changes in that branch are those needed for the patc
 * [attachabove](https://github.com/djpohly/dwl/wiki/attachabove)
 * [attachbottom](https://github.com/djpohly/dwl/wiki/attachbottom)
 * [masterOnRight](https://github.com/djpohly/dwl/wiki/masterOnRight)
-* [right](https://github.com/djpohly/dwl/wiki/right)
 * [restoretiling](https://github.com/djpohly/dwl/wiki/restoretiling)
 
 ### Clients & tags manipulation
@@ -67,7 +66,7 @@ Please ensure that the only changes in that branch are those needed for the patc
 * [fallback](https://github.com/djpohly/dwl/wiki/fallback)
 * [monitorconfig](https://github.com/djpohly/dwl/wiki/monitorconfig)
 * [focusMonPointer](https://github.com/djpohly/dwl/wiki/focusMonPointer)
-
+* [right](https://github.com/djpohly/dwl/wiki/right)
 
 ### Other
 * [alphafocus](https://github.com/djpohly/dwl/wiki/alphafocus)
