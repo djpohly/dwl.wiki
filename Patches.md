@@ -74,6 +74,7 @@ Please ensure that the only changes in that branch are those needed for the patc
 * [env](https://github.com/djpohly/dwl/wiki/env)
 * [floatBorderColor](https://github.com/djpohly/dwl/wiki/floatBorderColor)
 * [hideBehindFullscreen](https://github.com/djpohly/dwl/wiki/hideBehindFullscreen)
+* [keymap](https://github.com/djpohly/dwl/wiki/keymap)
 * [makedesktop](https://github.com/djpohly/dwl/wiki/makedesktop)
 * [outputPowerManagement](https://github.com/djpohly/dwl/wiki/outputPowerManagement)
 * [pointerConstraints](https://github.com/djpohly/dwl/wiki/pointerConstraints)
