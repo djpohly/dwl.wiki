@@ -44,6 +44,7 @@
 * [sticky](https://github.com/djpohly/dwl/wiki/sticky)
 * [swallow](https://github.com/djpohly/dwl/wiki/swallow)
 * [swaycompat](https://github.com/djpohly/dwl/wiki/swaycompat)
+* [sway-pointer-constraints](https://github.com/djpohly/dwl/wiki/Pointer-constraints-(mostly-copied-from-sway))
 * [switchtotag](https://github.com/djpohly/dwl/wiki/switchtotag)
 * [toggleKbLayout](https://github.com/djpohly/dwl/wiki/toggleKbLayout)
 * [toggleLayoutImmediately](https://github.com/djpohly/dwl/wiki/toggleLayoutImmediately)
