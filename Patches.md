@@ -83,4 +83,5 @@ Please ensure that the only changes in that branch are those needed for the patc
 * [privilegeDrop](https://github.com/djpohly/dwl/wiki/privilegeDrop)
 * [smartborders](https://github.com/djpohly/dwl/wiki/smartborders)
 * [swaycompat](https://github.com/djpohly/dwl/wiki/swaycompat)
+* [touchscreen](https://github.com/djpohly/dwl/wiki/touchscreen)
 * [vanitygaps](https://github.com/djpohly/dwl/wiki/vanitygaps)
