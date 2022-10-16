@@ -48,6 +48,7 @@
 * [switchtotag](https://github.com/djpohly/dwl/wiki/switchtotag)
 * [toggleKbLayout](https://github.com/djpohly/dwl/wiki/toggleKbLayout)
 * [toggleLayoutImmediately](https://github.com/djpohly/dwl/wiki/toggleLayoutImmediately)
+* [touchscreen](https://github.com/djpohly/dwl/wiki/touchscreen)
 * [unclutter](https://github.com/djpohly/dwl/wiki/unclutter)
 * [vanitygaps](https://github.com/djpohly/dwl/wiki/vanitygaps)
 * [vertile](https://github.com/djpohly/dwl/wiki/vertile)
