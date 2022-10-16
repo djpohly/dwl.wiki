@@ -13,7 +13,7 @@ static const char *const autostart[] = {
 ```
 
 ### Download
-- [2022-02-09](https://github.com/djpohly/dwl/compare/main...Sevz17:autostart.patch)
+- [2022-10-16](https://github.com/djpohly/dwl/compare/main...Sevz17:autostart.patch)
 - [wlroots-next](https://github.com/djpohly/dwl/compare/wlroots-next...Sevz17:autostart-wlroots-next.patch)
 - [v0.3.1](https://pastebin.com/raw/09Lmaew7)
 
