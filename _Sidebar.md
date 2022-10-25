@@ -6,6 +6,7 @@
 * [alwayscenter](https://github.com/djpohly/dwl/wiki/alwayscenter)
 * [attachabove](https://github.com/djpohly/dwl/wiki/attachabove)
 * [attachbottom](https://github.com/djpohly/dwl/wiki/attachbottom)
+* [autorotation](https://github.com/djpohly/dwl/wiki/autorotation)
 * [autostart](https://github.com/djpohly/dwl/wiki/autostart)
 * [bottomstack](https://github.com/djpohly/dwl/wiki/bottomstack)
 * [center](https://github.com/djpohly/dwl/wiki/center)
