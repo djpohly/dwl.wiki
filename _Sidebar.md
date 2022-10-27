@@ -37,6 +37,7 @@
 * [pointerConstraints](https://github.com/djpohly/dwl/wiki/pointerConstraints)
 * [privilegeDrop](https://github.com/djpohly/dwl/wiki/privilegeDrop)
 * [push](https://github.com/djpohly/dwl/wiki/push)
+* [restartdwl](https://github.com/djpohly/dwl/wiki/restartdwl)
 * [restoretiling](https://github.com/djpohly/dwl/wiki/restoretiling)
 * [right](https://github.com/djpohly/dwl/wiki/right)
 * [shiftview](https://github.com/djpohly/dwl/wiki/shiftview)
