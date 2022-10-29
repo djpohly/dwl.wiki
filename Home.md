@@ -18,6 +18,7 @@ Since dwl follows [suckless](https://suckless.org/) philosophy it doesn't provid
 - https://github.com/swaywm/sway/wiki/Useful-add-ons-for-sway
 - https://wiki.gentoo.org/wiki/Wayland_Desktop_Landscape
 - https://github.com/swaywm/sway/wiki/i3-Migration-Guide
+- https://github.com/natpen/awesome-wayland
 ## Contributing
 To submit a patch go to the [patches section](https://github.com/djpohly/dwl/wiki/Patches) for relevant instructions. 
 
