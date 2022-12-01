@@ -73,7 +73,7 @@ Please ensure that the only changes in that branch are those needed for the patc
 ### Other
 * [alphafocus](https://github.com/djpohly/dwl/wiki/alphafocus)
 * [autostart](https://github.com/djpohly/dwl/wiki/autostart)
-* [clipboard-manager](https://github.com/djpohly/dwl/wiki/clipboard-manager)
+* [clipboardManager](https://github.com/djpohly/dwl/wiki/clipboardManager)
 * [env](https://github.com/djpohly/dwl/wiki/env)
 * [floatBorderColor](https://github.com/djpohly/dwl/wiki/floatBorderColor)
 * [hideBehindFullscreen](https://github.com/djpohly/dwl/wiki/hideBehindFullscreen)
