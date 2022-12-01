@@ -73,6 +73,7 @@ Please ensure that the only changes in that branch are those needed for the patc
 ### Other
 * [alphafocus](https://github.com/djpohly/dwl/wiki/alphafocus)
 * [autostart](https://github.com/djpohly/dwl/wiki/autostart)
+* [clipboard-manager](https://github.com/djpohly/dwl/wiki/clipboard-manager)
 * [env](https://github.com/djpohly/dwl/wiki/env)
 * [floatBorderColor](https://github.com/djpohly/dwl/wiki/floatBorderColor)
 * [hideBehindFullscreen](https://github.com/djpohly/dwl/wiki/hideBehindFullscreen)
@@ -82,8 +83,8 @@ Please ensure that the only changes in that branch are those needed for the patc
 * [outputPowerManagement](https://github.com/djpohly/dwl/wiki/outputPowerManagement)
 * [pointerConstraints](https://github.com/djpohly/dwl/wiki/pointerConstraints)
 * [privilegeDrop](https://github.com/djpohly/dwl/wiki/privilegeDrop)
+* [restartdwl](https://github.com/djpohly/dwl/wiki/restartdwl)
 * [smartborders](https://github.com/djpohly/dwl/wiki/smartborders)
 * [swaycompat](https://github.com/djpohly/dwl/wiki/swaycompat)
 * [touchscreen](https://github.com/djpohly/dwl/wiki/touchscreen)
 * [vanitygaps](https://github.com/djpohly/dwl/wiki/vanitygaps)
-* [restartdwl](https://github.com/djpohly/dwl/wiki/restartdwl)
