@@ -12,6 +12,7 @@
 * [center](https://github.com/djpohly/dwl/wiki/center)
 * [centerterminal](https://github.com/djpohly/dwl/wiki/centerterminal)
 * [chainkeys](https://github.com/djpohly/dwl/wiki/chainkeys)
+* [clipboard-manager](https://github.com/djpohly/dwl/wiki/clipboard-manager)
 * [cursortheme](https://github.com/djpohly/dwl/wiki/cursortheme)
 * [cursorwarp](https://github.com/djpohly/dwl/wiki/cursorwarp)
 * [customfloat](https://github.com/djpohly/dwl/wiki/customfloat)
