@@ -1,5 +1,5 @@
 ### Description
-Implements chained keybindings (like the dwm (keychain)[https://dwm.suckless.org/patches/keychain/] patch).
+Implements chained keybindings (like the dwm [keychain](https://dwm.suckless.org/patches/keychain/) patch).
 
 A bindings can be set up sharing a leading chain key. This chain key will be triggered when Mod+chain is pressed. A subsequent keypress will be matched against bindings for that chain key.  
 
