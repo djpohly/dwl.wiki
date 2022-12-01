@@ -11,6 +11,7 @@
 * [bottomstack](https://github.com/djpohly/dwl/wiki/bottomstack)
 * [center](https://github.com/djpohly/dwl/wiki/center)
 * [centerterminal](https://github.com/djpohly/dwl/wiki/centerterminal)
+* [chainkeys](https://github.com/djpohly/dwl/wiki/chainkeys)
 * [cursortheme](https://github.com/djpohly/dwl/wiki/cursortheme)
 * [cursorwarp](https://github.com/djpohly/dwl/wiki/cursorwarp)
 * [customfloat](https://github.com/djpohly/dwl/wiki/customfloat)
