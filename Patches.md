@@ -56,6 +56,7 @@ Please ensure that the only changes in that branch are those needed for the patc
 * [toggleLayoutImmediately](https://github.com/djpohly/dwl/wiki/toggleLayoutImmediately)
 * [XF86keysym](https://github.com/djpohly/dwl/wiki/XF86keysym)
 * [en-keycodes](https://github.com/djpohly/dwl/wiki/en-keycodes)
+* [chainkeys](https://github.com/djpohly/dwl/wiki/chainkeys)
 
 ### Cursor
 * [cursortheme](https://github.com/djpohly/dwl/wiki/cursortheme)
