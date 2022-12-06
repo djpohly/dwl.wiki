@@ -13,8 +13,9 @@ static const char *const autostart[] = {
 ```
 
 ### Download
-- [v0.4-rc1](https://github.com/djpohly/dwl/compare/main...dm1tz:04rc1-autostart.patch)
 - [2022-12-05](https://github.com/djpohly/dwl/compare/main...sevz17:autostart.patch)
+- [wlroots-next 2022-12-05](https://github.com/djpohly/dwl/compare/wlroots-next...sevz17:autostart-wlroots-next.patch)
+- [v0.4-rc1](https://github.com/djpohly/dwl/compare/main...dm1tz:04rc1-autostart.patch)
 - [v0.3.1](https://pastebin.com/raw/09Lmaew7)
 
 ### Authors
