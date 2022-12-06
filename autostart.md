@@ -13,9 +13,9 @@ static const char *const autostart[] = {
 ```
 
 ### Download
-- [v0.4-r1](https://github.com/djpohly/dwl/compare/main...dm1tz:04rc1-autostart.patch)
-- [2022-10-16](https://github.com/djpohly/dwl/compare/main...Sevz17:autostart.patch)
+- [v0.4-rc1](https://github.com/djpohly/dwl/compare/main...dm1tz:04rc1-autostart.patch)
+- [2022-12-05](https://github.com/djpohly/dwl/compare/main...sevz17:autostart.patch)
 - [v0.3.1](https://pastebin.com/raw/09Lmaew7)
 
 ### Authors
-- [sevz](https://github.com/Sevz17)
+- [sevz](https://github.com/sevz17)
