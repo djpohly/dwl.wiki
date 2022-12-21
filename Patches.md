@@ -37,6 +37,7 @@ Please ensure that the only changes in that branch are those needed for the patc
 * [movestack](https://github.com/djpohly/dwl/wiki/movestack)
 * [push](https://github.com/djpohly/dwl/wiki/push)
 * [shiftview](https://github.com/djpohly/dwl/wiki/shiftview)
+* [singletagset](https://github.com/djpohly/dwl/wiki/singletagset)
 * [pertag](https://github.com/djpohly/dwl/wiki/pertag)
 * [centerterminal](https://github.com/djpohly/dwl/wiki/centerterminal)
 
