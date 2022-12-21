@@ -43,6 +43,7 @@
 * [restoretiling](https://github.com/djpohly/dwl/wiki/restoretiling)
 * [right](https://github.com/djpohly/dwl/wiki/right)
 * [shiftview](https://github.com/djpohly/dwl/wiki/shiftview)
+* [singletagset](https://github.com/djpohly/dwl/wiki/singletagset)
 * [smartborders](https://github.com/djpohly/dwl/wiki/smartborders)
 * [snail](https://github.com/djpohly/dwl/wiki/snail)
 * [sticky](https://github.com/djpohly/dwl/wiki/sticky)
