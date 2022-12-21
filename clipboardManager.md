@@ -20,7 +20,8 @@ Feel free to use this code however you want, but I can't guarantee it will work 
 
 
 ### Download
-- [2022-12-01](https://github.com/djpohly/dwl/compare/main...bencollerson:clipboard-manager.patch)
+- [2022-12-21](https://github.com/djpohly/dwl/compare/main...bencollerson:clipboard-manager.patch)
+- [2022-12-01](https://github.com/djpohly/dwl/compare/main...bencollerson:94d0a21.patch)
 
 ### Authors
 - [Ben Collerson](https://github.com/bencollerson)
