@@ -1,5 +1,5 @@
 ### Description
-This patch keeps layout, mwfact and nmaster per tag.
+Makes layout, mwfact and nmaster individual for every tag.
 
 ### Download
 - [v0.4](https://github.com/djpohly/dwl/compare/main...dm1tz:04-pertag.patch)
