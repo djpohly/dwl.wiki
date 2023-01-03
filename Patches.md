@@ -16,7 +16,7 @@ Then add your patch to the appropriate section in the list below and to the side
 ``` 
 Please ensure that the only changes in that branch are those needed for the patch; do not include multiple patches, personal changes to config.h, etc.
 
-## Layouts
+### Layouts
 * [bottomstack](https://github.com/djpohly/dwl/wiki/bottomstack)
 * [fibonacci](https://github.com/djpohly/dwl/wiki/fibonacci)
 * [gaplessgrid](https://github.com/djpohly/dwl/wiki/gaplessgrid)
