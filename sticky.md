@@ -1,7 +1,8 @@
 ### Description
-Adds ability to make a sticky client that is visible on all tags. This is similar to setting the client's tags to all 1's, but with the ability to easily return the client to its original tag by toggling it off by pressing specified keybind again.
+Adds a toggleable function that makes a sticky client that is visible on all tags.
 
 ### Download
+- [v0.4](https://github.com/djpohly/dwl/compare/main...dm1tz:04-sticky.patch)
 - [2022-08-28](https://github.com/djpohly/dwl/compare/main...dm1tz:sticky.patch)
 
 ### Authors
