@@ -34,6 +34,7 @@
 * [movestack](https://github.com/djpohly/dwl/wiki/movestack)
 * [namedscratchpads](https://github.com/djpohly/dwl/wiki/namedscratchpads)
 * [numlock](https://github.com/djpohly/dwl/wiki/numlock)
+* [onmousefocus](https://github.com/djpohly/dwl/wiki/onmousefocus)
 * [outputPowerManagement](https://github.com/djpohly/dwl/wiki/outputPowerManagement)
 * [pertag](https://github.com/djpohly/dwl/wiki/pertag)
 * [pointerConstraints](https://github.com/djpohly/dwl/wiki/pointerConstraints)
