@@ -58,6 +58,7 @@ Please ensure that the only changes in that branch are those needed for the patc
 * [XF86keysym](https://github.com/djpohly/dwl/wiki/XF86keysym)
 * [en-keycodes](https://github.com/djpohly/dwl/wiki/en-keycodes)
 * [chainkeys](https://github.com/djpohly/dwl/wiki/chainkeys)
+* [keychord](https://github.com/djpohly/dwl/wiki/keychord)
 
 ### Cursor
 * [cursortheme](https://github.com/djpohly/dwl/wiki/cursortheme)
