@@ -4,7 +4,7 @@ This patch implements sequences for chained keybindings (like the dwm [keychord]
 
 _Notes_: 
 - The maximum number of sequences is set to `5` in the `Keychord` struct for a given keybinding
-- This bundles the [keycodes](https://github.com/djpohly/dwl/wiki/keycodes) patch as an implementation dependency, maybe that can be avoided...
+- This original motivation was better support for [stumpwm](https://stumpwm.github.io/) style of keybindings
 
 ### Example
 
