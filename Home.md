@@ -9,6 +9,7 @@ Since dwl follows [suckless](https://suckless.org/) philosophy it doesn't provid
 ## Compatible status bars
 - [somebar](https://sr.ht/~raphi/somebar/) status bar designed for dwl
 - [dtaobarv2.sh](https://cdn.discordapp.com/attachments/792078050024095745/862428883423723560/dtaobarv2.sh) for use with [dtao](https://github.com/djpohly/dtao) (See "Pinned Messages" on the "customizations" channel of the [dwl Discord server](https://discord.gg/jJxZnrGPWN) for details.)
+- [dwlb](https://github.com/kolunmi/dwlb) a modified version of dtao, designed to emulate the status bar of [dwm](https://dwm.suckless.org/).
 - [dwlbar.sh](https://cdn.discordapp.com/attachments/792078050024095745/810926218529472592/dwlbar.sh) for use with [waybar](https://github.com/Alexays/Waybar) (See "Pinned Messages" on the "customizations" channel of the  [dwl Discord server](https://discord.gg/jJxZnrGPWN) for details.)
 - [waybar-dwl](https://codeberg.org/fauxmight/waybar-dwl.git) for use with [waybar](https://github.com/Alexays/Waybar)
 - [dwl-tags.sh](https://codeberg.org/novakane/yambar/src/branch/master/examples/scripts/dwl-tags.sh) for use with [yambar](https://codeberg.org/dnkl/yambar) (No longer required yambar has native module for dwl, See below)
