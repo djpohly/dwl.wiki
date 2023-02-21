@@ -64,7 +64,7 @@ Please ensure that the only changes in that branch are those needed for the patc
 * [cursortheme](https://github.com/djpohly/dwl/wiki/cursortheme)
 * [cursorwarp](https://github.com/djpohly/dwl/wiki/cursorwarp)
 * [unclutter](https://github.com/djpohly/dwl/wiki/unclutter)
-* [Type2Hide](https://github.com/djpohly/dwl/wiki/Type2Hide)
+* [hidecursor](https://github.com/djpohly/dwl/wiki/hidecursor)
 * [dragmfact](https://github.com/djpohly/dwl/wiki/dragmfact)
 * [nomousefocus](https://github.com/djpohly/dwl/wiki/nomousefocus)
 
