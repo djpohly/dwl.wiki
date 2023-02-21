@@ -27,6 +27,7 @@
 * [gaplessgrid](https://github.com/djpohly/dwl/wiki/gaplessgrid)
 * [gridmode](https://github.com/djpohly/dwl/wiki/gridmode)
 * [hideBehindFullscreen](https://github.com/djpohly/dwl/wiki/hideBehindFullscreen)
+* [hidecursor](https://github.com/djpohly/dwl/wiki/hidecursor)
 * [keychord](https://github.com/djpohly/dwl/wiki/keychord)
 * [keycodes](https://github.com/djpohly/dwl/wiki/keycodes)
 * [makedesktop](https://github.com/djpohly/dwl/wiki/makedesktop)
