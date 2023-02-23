@@ -8,6 +8,7 @@
 * [attachbottom](https://github.com/djpohly/dwl/wiki/attachbottom)
 * [autorotation](https://github.com/djpohly/dwl/wiki/autorotation)
 * [autostart](https://github.com/djpohly/dwl/wiki/autostart)
+* [bar-ipc](https://github.com/djpohly/dwl/wiki/bar-ipc)
 * [bottomstack](https://github.com/djpohly/dwl/wiki/bottomstack)
 * [center](https://github.com/djpohly/dwl/wiki/center)
 * [centerterminal](https://github.com/djpohly/dwl/wiki/centerterminal)
