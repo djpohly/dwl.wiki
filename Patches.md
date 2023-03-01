@@ -81,6 +81,7 @@ Please ensure that the only changes in that branch are those needed for the patc
 * [env](https://github.com/djpohly/dwl/wiki/env)
 * [floatBorderColor](https://github.com/djpohly/dwl/wiki/floatBorderColor)
 * [hideBehindFullscreen](https://github.com/djpohly/dwl/wiki/hideBehindFullscreen)
+* [ipc](https://github.com/djpohly/dwl/wiki/ipc)
 * [keymap](https://github.com/djpohly/dwl/wiki/keymap)
 * [makedesktop](https://github.com/djpohly/dwl/wiki/makedesktop)
 * [onlyquitonempty](https://github.com/djpohly/dwl/wiki/onlyquitonempty)
@@ -92,4 +93,3 @@ Please ensure that the only changes in that branch are those needed for the patc
 * [swaycompat](https://github.com/djpohly/dwl/wiki/swaycompat)
 * [touchscreen](https://github.com/djpohly/dwl/wiki/touchscreen)
 * [vanitygaps](https://github.com/djpohly/dwl/wiki/vanitygaps)
-* [bar-ipc](https://github.com/djpohly/dwl/wiki/bar-ipc)
