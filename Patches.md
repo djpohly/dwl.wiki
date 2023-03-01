@@ -82,7 +82,7 @@ Please ensure that the only changes in that branch are those needed for the patc
 * [floatBorderColor](https://github.com/djpohly/dwl/wiki/floatBorderColor)
 * [hideBehindFullscreen](https://github.com/djpohly/dwl/wiki/hideBehindFullscreen)
 * [ipc](https://github.com/djpohly/dwl/wiki/ipc)
-* [ipcClipboard](https://github.com/djpohly/dwl/wiki/ipcClipboard)
+* [clipboardipc](https://github.com/djpohly/dwl/wiki/clipboardipc)
 * [keymap](https://github.com/djpohly/dwl/wiki/keymap)
 * [makedesktop](https://github.com/djpohly/dwl/wiki/makedesktop)
 * [onlyquitonempty](https://github.com/djpohly/dwl/wiki/onlyquitonempty)
