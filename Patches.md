@@ -35,6 +35,7 @@ Please ensure that the only changes in that branch are those needed for the patc
 ### Clients & tags manipulation
 * [focusmaster](https://github.com/djpohly/dwl/wiki/focusmaster)
 * [movestack](https://github.com/djpohly/dwl/wiki/movestack)
+* [move-stack-top](https://github.com/djpohly/dwl/wiki/move-stack-top)
 * [push](https://github.com/djpohly/dwl/wiki/push)
 * [shiftview](https://github.com/djpohly/dwl/wiki/shiftview)
 * [singletagset](https://github.com/djpohly/dwl/wiki/singletagset)
