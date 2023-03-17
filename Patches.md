@@ -68,6 +68,7 @@ Please ensure that the only changes in that branch are those needed for the patc
 * [hidecursor](https://github.com/djpohly/dwl/wiki/hidecursor)
 * [dragmfact](https://github.com/djpohly/dwl/wiki/dragmfact)
 * [nomousefocus](https://github.com/djpohly/dwl/wiki/nomousefocus)
+* [mousefollowsfocus](https://github.com/djpohly/dwl/wiki/mouse-follows-focus)
 
 ### Monitor
 * [fallback](https://github.com/djpohly/dwl/wiki/fallback)
