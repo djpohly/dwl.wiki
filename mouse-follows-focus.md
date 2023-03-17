@@ -5,4 +5,4 @@ This patch adds the option to let the cursor jump to the center of new clients, 
 - [2023-03-17](https://github.com/djpohly/dwl/compare/main...0undefined:mouse-follows-focus.patch)
 
 ### Authors
-- [0undefinde](https://github.com/0undefined)
+- [0undefined](https://github.com/0undefined)
