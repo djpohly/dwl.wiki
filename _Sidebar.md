@@ -14,6 +14,7 @@
 * [chainkeys](https://github.com/djpohly/dwl/wiki/chainkeys)
 * [clipboardipc](https://github.com/djpohly/dwl/wiki/clipboardipc)
 * [clipboardManager](https://github.com/djpohly/dwl/wiki/clipboardManager)
+* [column layout](https://github.com/djpohly/dwl/wiki/column-layout)
 * [cursortheme](https://github.com/djpohly/dwl/wiki/cursortheme)
 * [cursorwarp](https://github.com/djpohly/dwl/wiki/cursorwarp)
 * [customfloat](https://github.com/djpohly/dwl/wiki/customfloat)
