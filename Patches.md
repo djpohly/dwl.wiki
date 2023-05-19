@@ -25,6 +25,7 @@ Please ensure that the only changes in that branch are those needed for the patc
 * [gridmode](https://github.com/djpohly/dwl/wiki/gridmode)
 * [snail](https://github.com/djpohly/dwl/wiki/snail)
 * [vertile](https://github.com/djpohly/dwl/wiki/vertile)
+* [centeredmaster](https://github.com/djpohly/dwl/wiki/centeredmaster)
 
 ### Clients placement
 * [alwayscenter](https://github.com/djpohly/dwl/wiki/alwayscenter)
