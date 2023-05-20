@@ -86,6 +86,7 @@ Please ensure that the only changes in that branch are those needed for the patc
 * [env](https://github.com/djpohly/dwl/wiki/env)
 * [floatBorderColor](https://github.com/djpohly/dwl/wiki/floatBorderColor)
 * [hideBehindFullscreen](https://github.com/djpohly/dwl/wiki/hideBehindFullscreen)
+* [genericgaps](https://github.com/djpohly/dwl/wiki/genericgaps)
 * [ipc](https://github.com/djpohly/dwl/wiki/ipc)
 * [keyboardshortcutsinhibit](https://github.com/djpohly/dwl/wiki/keyboardshortcutsinhibit)
 * [keymap](https://github.com/djpohly/dwl/wiki/keymap)
