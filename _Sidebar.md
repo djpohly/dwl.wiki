@@ -42,6 +42,7 @@
 * [movestack](https://github.com/djpohly/dwl/wiki/movestack)
 * [namedscratchpads](https://github.com/djpohly/dwl/wiki/namedscratchpads)
 * [nomousefocus](https://github.com/djpohly/dwl/wiki/nomousefocus)
+* [naturalscrolltrackpad](https://github.com/djpohly/dwl/wiki/naturalscrolltrackpad)
 * [numlock](https://github.com/djpohly/dwl/wiki/numlock)
 * [outputPowerManagement](https://github.com/djpohly/dwl/wiki/outputPowerManagement)
 * [pertag](https://github.com/djpohly/dwl/wiki/pertag)
