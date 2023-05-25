@@ -91,6 +91,7 @@ Please ensure that the only changes in that branch are those needed for the patc
 * [ipc](https://github.com/djpohly/dwl/wiki/ipc)
 * [keyboardshortcutsinhibit](https://github.com/djpohly/dwl/wiki/keyboardshortcutsinhibit)
 * [keymap](https://github.com/djpohly/dwl/wiki/keymap)
+* [keymapnotify](https://github.com/djpohly/dwl/wiki/keymapnotify)
 * [makedesktop](https://github.com/djpohly/dwl/wiki/makedesktop)
 * [onlyquitonempty](https://github.com/djpohly/dwl/wiki/onlyquitonempty)
 * [outputPowerManagement](https://github.com/djpohly/dwl/wiki/outputPowerManagement)
