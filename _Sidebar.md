@@ -36,6 +36,7 @@
 * [keyboardshortcutsinhibit](https://github.com/djpohly/dwl/wiki/keyboardshortcutsinhibit)
 * [keychord](https://github.com/djpohly/dwl/wiki/keychord)
 * [keycodes](https://github.com/djpohly/dwl/wiki/keycodes)
+* [keymapnotify](https://github.com/djpohly/dwl/wiki/keymapnotify)
 * [makedesktop](https://github.com/djpohly/dwl/wiki/makedesktop)
 * [masterOnRight](https://github.com/djpohly/dwl/wiki/masterOnRight)
 * [monitorconfig](https://github.com/djpohly/dwl/wiki/monitorconfig)
