@@ -84,6 +84,7 @@ Please ensure that the only changes in that branch are those needed for the patc
 * [autostart](https://github.com/djpohly/dwl/wiki/autostart)
 * [clipboardipc](https://github.com/djpohly/dwl/wiki/clipboardipc)
 * [clipboardManager](https://github.com/djpohly/dwl/wiki/clipboardManager)
+* [drmLeaseManager](https://github.com/djpohly/dwl/wiki/DRMLeaseManager)
 * [env](https://github.com/djpohly/dwl/wiki/env)
 * [floatBorderColor](https://github.com/djpohly/dwl/wiki/floatBorderColor)
 * [hideBehindFullscreen](https://github.com/djpohly/dwl/wiki/hideBehindFullscreen)
