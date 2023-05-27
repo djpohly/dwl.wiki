@@ -40,6 +40,7 @@ Please ensure that the only changes in that branch are those needed for the patc
 * [movestack](https://github.com/djpohly/dwl/wiki/movestack)
 * [move-stack-top](https://github.com/djpohly/dwl/wiki/move-stack-top)
 * [push](https://github.com/djpohly/dwl/wiki/push)
+* [sticky](https://github.com/djpohly/dwl/wiki/sticky)
 * [shiftview](https://github.com/djpohly/dwl/wiki/shiftview)
 * [singletagset](https://github.com/djpohly/dwl/wiki/singletagset)
 * [pertag](https://github.com/djpohly/dwl/wiki/pertag)
@@ -48,7 +49,7 @@ Please ensure that the only changes in that branch are those needed for the patc
 * [center](https://github.com/djpohly/dwl/wiki/center)
 * [customfloat](https://github.com/djpohly/dwl/wiki/customfloat)
 * [namedscratchpads](https://github.com/djpohly/dwl/wiki/namedscratchpads)
-* [sticky](https://github.com/djpohly/dwl/wiki/sticky)
+* [stickyrule](https://github.com/djpohly/dwl/wiki/stickyrule)
 * [swallow](https://github.com/djpohly/dwl/wiki/swallow)
 * [switchtotag](https://github.com/djpohly/dwl/wiki/switchtotag)
 
