@@ -68,4 +68,5 @@
 * [unclutter](https://github.com/djpohly/dwl/wiki/unclutter)
 * [vanitygaps](https://github.com/djpohly/dwl/wiki/vanitygaps)
 * [vertile](https://github.com/djpohly/dwl/wiki/vertile)
+* [virtualpointer](https://github.com/djpohly/dwl/wiki/virtualpointer)
 * [XF86keysym](https://github.com/djpohly/dwl/wiki/XF86keysym)
