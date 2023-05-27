@@ -58,6 +58,7 @@
 * [smartborders](https://github.com/djpohly/dwl/wiki/smartborders)
 * [snail](https://github.com/djpohly/dwl/wiki/snail)
 * [sticky](https://github.com/djpohly/dwl/wiki/sticky)
+* [stickyrule](https://github.com/djpohly/dwl/wiki/stickyrule)
 * [swallow](https://github.com/djpohly/dwl/wiki/swallow)
 * [swaycompat](https://github.com/djpohly/dwl/wiki/swaycompat)
 * [sway-pointer-constraints](https://github.com/djpohly/dwl/wiki/Sway-pointer-constraints)
