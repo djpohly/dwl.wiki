@@ -62,6 +62,7 @@ Please ensure that the only changes in that branch are those needed for the patc
 * [numlock](https://github.com/djpohly/dwl/wiki/numlock)
 * [toggleKbLayout](https://github.com/djpohly/dwl/wiki/toggleKbLayout)
 * [toggleLayoutImmediately](https://github.com/djpohly/dwl/wiki/toggleLayoutImmediately)
+* [virtualpointer](https://github.com/djpohly/dwl/wiki/virtualpointer)
 * [XF86keysym](https://github.com/djpohly/dwl/wiki/XF86keysym)
 
 ### Cursor
