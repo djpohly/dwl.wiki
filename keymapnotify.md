@@ -16,7 +16,7 @@ static const Block blocks[] = {
 ```
 
 ### Download
-- [2023-05-26](https://github.com/djpohly/dwl/compare/main...NikitaIvanovV:keymapnotify.patch)
+- [2023-05-28](https://github.com/djpohly/dwl/compare/main...NikitaIvanovV:keymapnotify.patch)
 
 ### Authors
 - [Nikita Ivanov](https://github.com/NikitaIvanovV)
