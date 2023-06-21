@@ -1,7 +1,6 @@
 ### Description
 Adds SIMPLE touchscreen functionality.<br>
 Currently emulates mouse movement and button presses.<br>
-!!!CURRENTLY (2023-03-31) WILL ONLY WORK WITH THE sway-pointer-constraints PATCH!!!
 
 ### Download
 - [2023-03-31](https://github.com/djpohly/dwl/compare/main...fauxmight:dwl:simple_touch_input.patch)
