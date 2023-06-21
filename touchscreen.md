@@ -7,5 +7,5 @@ Currently emulates mouse movement and button presses.<br>
 - [2022-10-16](https://github.com/djpohly/dwl/compare/main...Unprex:touch-screen.patch)
 
 ### Authors
-- [Unprex](https://github.com/Unprex)
 - [fauxmight](https://github.com/fauxmight)
+- [Unprex](https://github.com/Unprex)
