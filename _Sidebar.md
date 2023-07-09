@@ -20,6 +20,7 @@
 * [cursorwarp](https://github.com/djpohly/dwl/wiki/cursorwarp)
 * [customfloat](https://github.com/djpohly/dwl/wiki/customfloat)
 * [cyclelayouts](https://github.com/djpohly/dwl/wiki/cyclelayouts)
+* [deck](https://github.com/djpohly/dwl/wiki/deck)
 * [dragmfact](https://github.com/djpohly/dwl/wiki/dragmfact)
 * [env](https://github.com/djpohly/dwl/wiki/env)
 * [fallback](https://github.com/djpohly/dwl/wiki/fallback)
