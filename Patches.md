@@ -20,6 +20,7 @@ Please ensure that the only changes in that branch are those needed for the patc
 * [bottomstack](https://github.com/djpohly/dwl/wiki/bottomstack)
 * [column](https://github.com/djpohly/dwl/wiki/column-layout)
 * [cyclelayouts](https://github.com/djpohly/dwl/wiki/cyclelayouts)
+* [deck](https://github.com/djpohly/dwl/wiki/deck)
 * [fibonacci](https://github.com/djpohly/dwl/wiki/fibonacci)
 * [gaplessgrid](https://github.com/djpohly/dwl/wiki/gaplessgrid)
 * [gridmode](https://github.com/djpohly/dwl/wiki/gridmode)
