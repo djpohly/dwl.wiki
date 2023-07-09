@@ -60,6 +60,7 @@ Please ensure that the only changes in that branch are those needed for the patc
 * [keycodes](https://github.com/djpohly/dwl/wiki/keycodes)
 * [naturalscrolltrackpad](https://github.com/djpohly/dwl/wiki/naturalscrolltrackpad)
 * [numlock](https://github.com/djpohly/dwl/wiki/numlock)
+* [primary-sel-off](https://github.com/djpohly/dwl/wiki/Primary-Selection)
 * [sway-pointer-constraints](https://github.com/djpohly/dwl/wiki/Sway-pointer-constraints)
 * [toggleKbLayout](https://github.com/djpohly/dwl/wiki/toggleKbLayout)
 * [toggleLayoutImmediately](https://github.com/djpohly/dwl/wiki/toggleLayoutImmediately)
