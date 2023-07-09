@@ -52,6 +52,7 @@
 * [outputPowerManagement](https://github.com/djpohly/dwl/wiki/outputPowerManagement)
 * [pertag](https://github.com/djpohly/dwl/wiki/pertag)
 * [pointerConstraints](https://github.com/djpohly/dwl/wiki/pointerConstraints)
+* [primary-sel-off](https://github.com/djpohly/dwl/wiki/Primary-Selection)
 * [privilegeDrop](https://github.com/djpohly/dwl/wiki/privilegeDrop)
 * [push](https://github.com/djpohly/dwl/wiki/push)
 * [restartdwl](https://github.com/djpohly/dwl/wiki/restartdwl)
