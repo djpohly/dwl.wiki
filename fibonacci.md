@@ -21,7 +21,7 @@ Arranges windows in a Fibonacci spiral or dwindle.
 - [2021-05-06](https://github.com/djpohly/dwl/compare/main...917Wolf:fib.patch)
 
 ### Authors
-- Niki Yoshiuchi
-- [917Wolf](https://github.com/917Wolf)
-- [medanisjbara](https://github.com/medanisjbara)
 - [Abanoub8](https://github.com/Abanoub8)
+- [medanisjbara](https://github.com/medanisjbara)
+- [917Wolf](https://github.com/917Wolf)
+- Niki Yoshiuchi
