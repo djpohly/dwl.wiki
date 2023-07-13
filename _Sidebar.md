@@ -23,6 +23,7 @@
 * [deck](https://github.com/djpohly/dwl/wiki/deck)
 * [dragmfact](https://github.com/djpohly/dwl/wiki/dragmfact)
 * [env](https://github.com/djpohly/dwl/wiki/env)
+* [fakefullscreen](https://github.com/djpohly/dwl/wiki/fakefullscreen)
 * [fallback](https://github.com/djpohly/dwl/wiki/fallback)
 * [fibonacci](https://github.com/djpohly/dwl/wiki/fibonacci)
 * [floatBorderColor](https://github.com/djpohly/dwl/wiki/floatBorderColor)
