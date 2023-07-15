@@ -32,6 +32,7 @@ Please ensure that the only changes in that branch are those needed for the patc
 * [alwayscenter](https://github.com/djpohly/dwl/wiki/alwayscenter)
 * [attachabove](https://github.com/djpohly/dwl/wiki/attachabove)
 * [attachbottom](https://github.com/djpohly/dwl/wiki/attachbottom)
+* [attachtop](https://github.com/djpohly/dwl/wiki/attachtop)
 * [masterOnRight](https://github.com/djpohly/dwl/wiki/masterOnRight)
 * [restoretiling](https://github.com/djpohly/dwl/wiki/restoretiling)
 
