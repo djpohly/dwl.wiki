@@ -18,6 +18,7 @@ Please ensure that the only changes in that branch are those needed for the patc
 
 ### Layouts
 * [bottomstack](https://github.com/djpohly/dwl/wiki/bottomstack)
+* [centeredmaster](https://github.com/djpohly/dwl/wiki/centeredmaster)
 * [column](https://github.com/djpohly/dwl/wiki/column-layout)
 * [cyclelayouts](https://github.com/djpohly/dwl/wiki/cyclelayouts)
 * [deck](https://github.com/djpohly/dwl/wiki/deck)
@@ -26,7 +27,6 @@ Please ensure that the only changes in that branch are those needed for the patc
 * [gridmode](https://github.com/djpohly/dwl/wiki/gridmode)
 * [snail](https://github.com/djpohly/dwl/wiki/snail)
 * [vertile](https://github.com/djpohly/dwl/wiki/vertile)
-* [centeredmaster](https://github.com/djpohly/dwl/wiki/centeredmaster)
 
 ### Clients placement
 * [alwayscenter](https://github.com/djpohly/dwl/wiki/alwayscenter)
