@@ -100,6 +100,7 @@ Please ensure that the only changes in that branch are those needed for the patc
 * [keymap](https://github.com/djpohly/dwl/wiki/keymap)
 * [keymapnotify](https://github.com/djpohly/dwl/wiki/keymapnotify)
 * [makedesktop](https://github.com/djpohly/dwl/wiki/makedesktop)
+* [menu](https://github.com/djpohly/dwl/wiki/menu)
 * [onlyquitonempty](https://github.com/djpohly/dwl/wiki/onlyquitonempty)
 * [outputPowerManagement](https://github.com/djpohly/dwl/wiki/outputPowerManagement)
 * [pointerConstraints](https://github.com/djpohly/dwl/wiki/pointerConstraints)
