@@ -2,7 +2,8 @@
 Adds a spiral-inspired layout for wide screens.
 
 ### Download
-- [2022-07-19](https://github.com/djpohly/dwl/compare/main...dimkr:dwl:snail.patch)
+- [2023-07-15](https://github.com/djpohly/dwl/compare/main...dimkr:dwl:snail.patch) (backports the flickering fix from genericgaps by @NikitaIvanovV)
+- [2022-07-19](https://github.com/djpohly/dwl/compare/main...dimkr:dwl:snail-old.patch)
 
 ### Authors
 - [Dima Krasner](https://github.com/dimkr)
