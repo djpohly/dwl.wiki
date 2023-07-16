@@ -61,6 +61,7 @@
 * [restartdwl](https://github.com/djpohly/dwl/wiki/restartdwl)
 * [restoretiling](https://github.com/djpohly/dwl/wiki/restoretiling)
 * [right](https://github.com/djpohly/dwl/wiki/right)
+* [rotatetags](https://github.com/djpohly/dwl/wiki/rotatetags)
 * [shiftview](https://github.com/djpohly/dwl/wiki/shiftview)
 * [singletagset](https://github.com/djpohly/dwl/wiki/singletagset)
 * [smartborders](https://github.com/djpohly/dwl/wiki/smartborders)
