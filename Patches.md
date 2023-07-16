@@ -43,6 +43,7 @@ Please ensure that the only changes in that branch are those needed for the patc
 * [move-stack-top](https://github.com/djpohly/dwl/wiki/move-stack-top)
 * [push](https://github.com/djpohly/dwl/wiki/push)
 * [sticky](https://github.com/djpohly/dwl/wiki/sticky)
+* [rotatetags](https://github.com/djpohly/dwl/wiki/rotatetags)
 * [shiftview](https://github.com/djpohly/dwl/wiki/shiftview)
 * [singletagset](https://github.com/djpohly/dwl/wiki/singletagset)
 * [pertag](https://github.com/djpohly/dwl/wiki/pertag)
