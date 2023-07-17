@@ -76,6 +76,7 @@
 * [toggleLayoutImmediately](https://github.com/djpohly/dwl/wiki/toggleLayoutImmediately)
 * [touchscreen](https://github.com/djpohly/dwl/wiki/touchscreen)
 * [unclutter](https://github.com/djpohly/dwl/wiki/unclutter)
+* [uselessgaps](https://github.com/djpohly/dwl/wiki/uselessgaps)
 * [vanitygaps](https://github.com/djpohly/dwl/wiki/vanitygaps)
 * [vertile](https://github.com/djpohly/dwl/wiki/vertile)
 * [virtualpointer](https://github.com/djpohly/dwl/wiki/virtualpointer)
