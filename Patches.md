@@ -110,4 +110,5 @@ Please ensure that the only changes in that branch are those needed for the patc
 * [smartborders](https://github.com/djpohly/dwl/wiki/smartborders)
 * [swaycompat](https://github.com/djpohly/dwl/wiki/swaycompat)
 * [touchscreen](https://github.com/djpohly/dwl/wiki/touchscreen)
+* [uselessgaps](https://github.com/djpohly/dwl/wiki/uselessgaps)
 * [vanitygaps](https://github.com/djpohly/dwl/wiki/vanitygaps)
