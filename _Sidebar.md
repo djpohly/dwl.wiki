@@ -23,6 +23,7 @@
 * [cyclelayouts](https://github.com/djpohly/dwl/wiki/cyclelayouts)
 * [deck](https://github.com/djpohly/dwl/wiki/deck)
 * [dragmfact](https://github.com/djpohly/dwl/wiki/dragmfact)
+* [en-keycodes](https://github.com/djpohly/dwl/wiki/en-keycodes)
 * [env](https://github.com/djpohly/dwl/wiki/env)
 * [fallback](https://github.com/djpohly/dwl/wiki/fallback)
 * [fibonacci](https://github.com/djpohly/dwl/wiki/fibonacci)
