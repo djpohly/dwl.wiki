@@ -78,6 +78,7 @@ Please ensure that the only changes in that branch are those needed for the patc
 * [mouse-follows-focus](https://github.com/djpohly/dwl/wiki/mouse-follows-focus)
 * [nomousefocus](https://github.com/djpohly/dwl/wiki/nomousefocus)
 * [unclutter](https://github.com/djpohly/dwl/wiki/unclutter)
+* [xcursor](https://github.com/djpohly/dwl/wiki/xcursor)
 
 ### Monitor
 * [autorotation](https://github.com/djpohly/dwl/wiki/autorotation)
