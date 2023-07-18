@@ -1,6 +1,4 @@
 ### Description
-Useless Gaps
-
 - KISS (Keep it simple and stupid)
 - Use common gap value instead of separate inner and outer gaps
 - Set gap value in config.h and toggle gaps on or off
