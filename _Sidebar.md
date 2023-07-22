@@ -13,6 +13,7 @@
 * [center](https://github.com/djpohly/dwl/wiki/center)
 * [centeredmaster](https://github.com/djpohly/dwl/wiki/centeredmaster)
 * [centerterminal](https://github.com/djpohly/dwl/wiki/centerterminal)
+* [cfacts](https://github.com/djpohly/dwl/wiki/cfacts)
 * [chainkeys](https://github.com/djpohly/dwl/wiki/chainkeys)
 * [clipboardipc](https://github.com/djpohly/dwl/wiki/clipboardipc)
 * [clipboardManager](https://github.com/djpohly/dwl/wiki/clipboardManager)
