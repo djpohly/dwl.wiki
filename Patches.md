@@ -38,6 +38,7 @@ Please ensure that the only changes in that branch are those needed for the patc
 
 ### Clients & tags manipulation
 * [centerterminal](https://github.com/djpohly/dwl/wiki/centerterminal)
+* [cfacts](https://github.com/djpohly/dwl/wiki/cfacts)
 * [focusmaster](https://github.com/djpohly/dwl/wiki/focusmaster)
 * [movestack](https://github.com/djpohly/dwl/wiki/movestack)
 * [move-stack-top](https://github.com/djpohly/dwl/wiki/move-stack-top)
