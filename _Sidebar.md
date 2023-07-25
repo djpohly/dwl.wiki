@@ -15,6 +15,7 @@
 * [centerterminal](https://github.com/djpohly/dwl/wiki/centerterminal)
 * [cfacts](https://github.com/djpohly/dwl/wiki/cfacts)
 * [chainkeys](https://github.com/djpohly/dwl/wiki/chainkeys)
+* [clientopacity](https://github.com/djpohly/dwl/wiki/clientopacity)
 * [clipboardipc](https://github.com/djpohly/dwl/wiki/clipboardipc)
 * [clipboardManager](https://github.com/djpohly/dwl/wiki/clipboardManager)
 * [column layout](https://github.com/djpohly/dwl/wiki/column-layout)
