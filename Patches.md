@@ -48,6 +48,7 @@ Please ensure that the only changes in that branch are those needed for the patc
 * [shiftview](https://github.com/djpohly/dwl/wiki/shiftview)
 * [singletagset](https://github.com/djpohly/dwl/wiki/singletagset)
 * [pertag](https://github.com/djpohly/dwl/wiki/pertag)
+* [zoomswap](https://github.com/djpohly/dwl/wiki/zoomswap)
 
 ### Rules
 * [center](https://github.com/djpohly/dwl/wiki/center)
