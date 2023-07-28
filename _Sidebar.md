@@ -85,3 +85,4 @@
 * [virtualpointer](https://github.com/djpohly/dwl/wiki/virtualpointer)
 * [xcursor](https://github.com/djpohly/dwl/wiki/xcursor)
 * [XF86keysym](https://github.com/djpohly/dwl/wiki/XF86keysym)
+* [zoomswap](https://github.com/djpohly/dwl/wiki/zoomswap)
