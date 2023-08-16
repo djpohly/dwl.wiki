@@ -16,3 +16,4 @@ foot is the terminal by default, you can change it in client rules in config.h.
 - [Palanix](https://github.com/PalanixYT)
 - [Nikita Ivanov](https://github.com/NikitaIvanovV)
 - [Connor Worrell](https://github.com/ConnorWorrell)
+- [Mewkl](https://github.com/mewkl)
