@@ -61,6 +61,7 @@
 * [primary-sel-off](https://github.com/djpohly/dwl/wiki/Primary-Selection)
 * [privilegeDrop](https://github.com/djpohly/dwl/wiki/privilegeDrop)
 * [push](https://github.com/djpohly/dwl/wiki/push)
+* [regions](https://github.com/djpohly/dwl/wiki/regions)
 * [restartdwl](https://github.com/djpohly/dwl/wiki/restartdwl)
 * [restoretiling](https://github.com/djpohly/dwl/wiki/restoretiling)
 * [right](https://github.com/djpohly/dwl/wiki/right)
