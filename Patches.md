@@ -57,6 +57,7 @@ Please ensure that the only changes in that branch are those needed for the patc
 * [stickyrule](https://github.com/djpohly/dwl/wiki/stickyrule)
 * [swallow](https://github.com/djpohly/dwl/wiki/swallow)
 * [switchtotag](https://github.com/djpohly/dwl/wiki/switchtotag)
+* [regexrules](https://github.com/djpohly/dwl/wiki/regexrules)
 
 ### Input
 * [chainkeys](https://github.com/djpohly/dwl/wiki/chainkeys)
