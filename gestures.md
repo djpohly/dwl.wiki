@@ -11,7 +11,7 @@ static const Gesture gestures[] = {
 ### Download
 Apply on top of [pointerGesturesUnstableV1 patch](https://github.com/djpohly/dwl/wiki/pointerGesturesUnstableV1).
 
-- [2023-09-09](https://github.com/djpohly/dwl/compare/main...wochap:gestures.patch)
+- [2023-09-09](https://github.com/wochap/dwl/compare/pointer-gestures-unstable-v1...wochap:gestures.patch)
 
 ### Authors
 - [wochap](https://github.com/wochap)
