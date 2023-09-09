@@ -58,7 +58,7 @@
 * [outputPowerManagement](https://github.com/djpohly/dwl/wiki/outputPowerManagement)
 * [pertag](https://github.com/djpohly/dwl/wiki/pertag)
 * [pointerConstraints](https://github.com/djpohly/dwl/wiki/pointerConstraints)
-* [pointerGestures](https://github.com/djpohly/dwl/wiki/Pointer-Gestures)
+* [pointerGesturesUnstableV1](https://github.com/djpohly/dwl/wiki/pointerGesturesUnstableV1)
 * [primary-sel-off](https://github.com/djpohly/dwl/wiki/Primary-Selection)
 * [privilegeDrop](https://github.com/djpohly/dwl/wiki/privilegeDrop)
 * [push](https://github.com/djpohly/dwl/wiki/push)
