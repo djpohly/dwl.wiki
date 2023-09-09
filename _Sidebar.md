@@ -34,6 +34,7 @@
 * [focusMonPointer](https://github.com/djpohly/dwl/wiki/focusMonPointer)
 * [gaplessgrid](https://github.com/djpohly/dwl/wiki/gaplessgrid)
 * [genericgaps](https://github.com/djpohly/dwl/wiki/genericgaps)
+* [gestures](https://github.com/djpohly/dwl/wiki/gestures)
 * [gridmode](https://github.com/djpohly/dwl/wiki/gridmode)
 * [hideBehindFullscreen](https://github.com/djpohly/dwl/wiki/hideBehindFullscreen)
 * [hidecursor](https://github.com/djpohly/dwl/wiki/hidecursor)
