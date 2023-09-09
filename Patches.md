@@ -117,3 +117,5 @@ Please ensure that the only changes in that branch are those needed for the patc
 * [touchscreen](https://github.com/djpohly/dwl/wiki/touchscreen)
 * [uselessgaps](https://github.com/djpohly/dwl/wiki/uselessgaps)
 * [vanitygaps](https://github.com/djpohly/dwl/wiki/vanitygaps)
+* [gestures](https://github.com/djpohly/dwl/wiki/gestures)
+
