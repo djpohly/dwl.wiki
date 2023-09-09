@@ -72,7 +72,7 @@ Please ensure that the only changes in that branch are those needed for the patc
 * [toggleLayoutImmediately](https://github.com/djpohly/dwl/wiki/toggleLayoutImmediately)
 * [virtualpointer](https://github.com/djpohly/dwl/wiki/virtualpointer)
 * [XF86keysym](https://github.com/djpohly/dwl/wiki/XF86keysym)
-* [pointer-gestures-unstable-v1](https://github.com/djpohly/dwl/wiki/pointer-gestures-unstable-v1)
+* [pointerGesturesUnstableV1](https://github.com/djpohly/dwl/wiki/pointerGesturesUnstableV1)
 
 ### Cursor
 * [cursortheme](https://github.com/djpohly/dwl/wiki/cursortheme)
