@@ -1,5 +1,5 @@
 ### Description
-Implement modes, default mode is NORMAL
+Implement modes, default mode is `NORMAL`
 
 ### Example
 
