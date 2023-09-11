@@ -44,7 +44,6 @@
 * [keychord](https://github.com/djpohly/dwl/wiki/keychord)
 * [keycodes](https://github.com/djpohly/dwl/wiki/keycodes)
 * [keymap](https://github.com/djpohly/dwl/wiki/keymap)
-* [keymapnotify](https://github.com/djpohly/dwl/wiki/keymapnotify)
 * [makedesktop](https://github.com/djpohly/dwl/wiki/makedesktop)
 * [masterOnRight](https://github.com/djpohly/dwl/wiki/masterOnRight)
 * [menu](https://github.com/djpohly/dwl/wiki/menu)
