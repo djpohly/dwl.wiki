@@ -73,6 +73,7 @@ Please ensure that the only changes in that branch are those needed for the patc
 * [virtualpointer](https://github.com/djpohly/dwl/wiki/virtualpointer)
 * [XF86keysym](https://github.com/djpohly/dwl/wiki/XF86keysym)
 * [pointerGesturesUnstableV1](https://github.com/djpohly/dwl/wiki/pointerGesturesUnstableV1)
+* [modes](https://github.com/djpohly/dwl/wiki/modes)
 
 ### Cursor
 * [cursortheme](https://github.com/djpohly/dwl/wiki/cursortheme)
