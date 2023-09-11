@@ -62,6 +62,7 @@ Please ensure that the only changes in that branch are those needed for the patc
 ### Input
 * [chainkeys](https://github.com/djpohly/dwl/wiki/chainkeys)
 * [en-keycodes](https://github.com/djpohly/dwl/wiki/en-keycodes)
+* [kblayout](https://github.com/djpohly/dwl/wiki/kblayout)
 * [keychord](https://github.com/djpohly/dwl/wiki/keychord)
 * [keycodes](https://github.com/djpohly/dwl/wiki/keycodes)
 * [naturalscrolltrackpad](https://github.com/djpohly/dwl/wiki/naturalscrolltrackpad)
