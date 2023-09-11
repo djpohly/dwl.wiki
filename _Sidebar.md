@@ -47,6 +47,7 @@
 * [makedesktop](https://github.com/djpohly/dwl/wiki/makedesktop)
 * [masterOnRight](https://github.com/djpohly/dwl/wiki/masterOnRight)
 * [menu](https://github.com/djpohly/dwl/wiki/menu)
+* [modes](https://github.com/djpohly/dwl/wiki/modes)
 * [monitorconfig](https://github.com/djpohly/dwl/wiki/monitorconfig)
 * [mouse-follows-focus](https://github.com/djpohly/dwl/wiki/mouse-follows-focus)
 * [movestack](https://github.com/djpohly/dwl/wiki/movestack)
