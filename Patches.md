@@ -41,6 +41,8 @@ Please ensure that the only changes in that branch are those needed for the patc
 * [cfacts](https://github.com/djpohly/dwl/wiki/cfacts)
 * [focusmaster](https://github.com/djpohly/dwl/wiki/focusmaster)
 * [movestack](https://github.com/djpohly/dwl/wiki/movestack)
+* [movecenter](https://github.com/djpohly/dwl/wiki/movecenter)
+* [moveresizekb](https://github.com/djpohly/dwl/wiki/moveresizekb)
 * [move-stack-top](https://github.com/djpohly/dwl/wiki/move-stack-top)
 * [push](https://github.com/djpohly/dwl/wiki/push)
 * [sticky](https://github.com/djpohly/dwl/wiki/sticky)
