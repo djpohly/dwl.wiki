@@ -51,6 +51,8 @@
 * [monitorconfig](https://github.com/djpohly/dwl/wiki/monitorconfig)
 * [mouse-follows-focus](https://github.com/djpohly/dwl/wiki/mouse-follows-focus)
 * [movestack](https://github.com/djpohly/dwl/wiki/movestack)
+* [movecenter](https://github.com/djpohly/dwl/wiki/movecenter)
+* [moveresizekb](https://github.com/djpohly/dwl/wiki/moveresizekb)
 * [move-stack-top](https://github.com/djpohly/dwl/wiki/move-stack-top)
 * [namedscratchpads](https://github.com/djpohly/dwl/wiki/namedscratchpads)
 * [naturalscrolltrackpad](https://github.com/djpohly/dwl/wiki/naturalscrolltrackpad)
