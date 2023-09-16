@@ -74,6 +74,7 @@
 * [rotatetags](https://github.com/djpohly/dwl/wiki/rotatetags)
 * [shiftview](https://github.com/djpohly/dwl/wiki/shiftview)
 * [singletagset](https://github.com/djpohly/dwl/wiki/singletagset)
+* [simplegaps](https://github.com/djpohly/dwl/wiki/simplegaps)
 * [smartborders](https://github.com/djpohly/dwl/wiki/smartborders)
 * [snail](https://github.com/djpohly/dwl/wiki/snail)
 * [sticky](https://github.com/djpohly/dwl/wiki/sticky)
