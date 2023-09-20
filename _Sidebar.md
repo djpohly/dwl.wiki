@@ -40,6 +40,7 @@
 * [hidecursor](https://github.com/djpohly/dwl/wiki/hidecursor)
 * [ipc](https://github.com/djpohly/dwl/wiki/ipc)
 * [kblayout](https://github.com/djpohly/dwl/wiki/kblayout)
+* [kbrules](https://github.com/djpohly/dwl/wiki/kbrules)
 * [keyboardshortcutsinhibit](https://github.com/djpohly/dwl/wiki/keyboardshortcutsinhibit)
 * [keychord](https://github.com/djpohly/dwl/wiki/keychord)
 * [keycodes](https://github.com/djpohly/dwl/wiki/keycodes)
