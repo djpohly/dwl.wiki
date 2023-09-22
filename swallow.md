@@ -20,4 +20,4 @@ foot is the terminal by default, you can change it in client rules in config.h.
 - [Connor Worrell](https://github.com/ConnorWorrell)
 - [Mewkl](https://github.com/mewkl)
 - [Choc](https://github.com/youbitchoc)
-- [sinan mohd](https://git.sinanmohd.com)
+- [Sinan Mohd](https://git.sinanmohd.com)
