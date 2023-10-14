@@ -85,6 +85,7 @@ Please ensure that the only changes in that branch are those needed for the patc
 * [hidecursor](https://github.com/djpohly/dwl/wiki/hidecursor)
 * [mouse-follows-focus](https://github.com/djpohly/dwl/wiki/mouse-follows-focus)
 * [nomousefocus](https://github.com/djpohly/dwl/wiki/nomousefocus)
+* [relativemouseresize](https://github.com/djpohly/dwl/wiki/relativemouseresize)
 * [unclutter](https://github.com/djpohly/dwl/wiki/unclutter)
 * [xcursor](https://github.com/djpohly/dwl/wiki/xcursor)
 
