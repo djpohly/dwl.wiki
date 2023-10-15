@@ -10,4 +10,4 @@
 
 ### Authors
 - [Serene Void](https://github.com/serenevoid)
-- [Rayan Nakib](https://nakibrayan2.pages.dev
+- [Rayan Nakib](https://nakibrayan2.pages.dev)
