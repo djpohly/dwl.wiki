@@ -40,6 +40,7 @@ Please ensure that the only changes in that branch are those needed for the patc
 * [centerterminal](https://github.com/djpohly/dwl/wiki/centerterminal)
 * [cfacts](https://github.com/djpohly/dwl/wiki/cfacts)
 * [focusmaster](https://github.com/djpohly/dwl/wiki/focusmaster)
+* [focusdir](https://github.com/djpohly/dwl/wiki/focusdir)
 * [movestack](https://github.com/djpohly/dwl/wiki/movestack)
 * [movecenter](https://github.com/djpohly/dwl/wiki/movecenter)
 * [moveresizekb](https://github.com/djpohly/dwl/wiki/moveresizekb)
@@ -51,6 +52,7 @@ Please ensure that the only changes in that branch are those needed for the patc
 * [singletagset](https://github.com/djpohly/dwl/wiki/singletagset)
 * [pertag](https://github.com/djpohly/dwl/wiki/pertag)
 * [zoomswap](https://github.com/djpohly/dwl/wiki/zoomswap)
+
 
 ### Rules
 * [center](https://github.com/djpohly/dwl/wiki/center)
