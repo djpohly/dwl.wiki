@@ -8,6 +8,8 @@ static const Gesture gestures[] = {
 };
 ```
 
+**NOTE:** the example above requires the following patch https://github.com/djpohly/dwl/wiki/shiftview
+
 ### Download
 Apply on top of [pointerGesturesUnstableV1 patch](https://github.com/djpohly/dwl/wiki/pointerGesturesUnstableV1).
 
