@@ -45,12 +45,13 @@ Please ensure that the only changes in that branch are those needed for the patc
 * [movecenter](https://github.com/djpohly/dwl/wiki/movecenter)
 * [moveresizekb](https://github.com/djpohly/dwl/wiki/moveresizekb)
 * [move-stack-top](https://github.com/djpohly/dwl/wiki/move-stack-top)
+* [pertag](https://github.com/djpohly/dwl/wiki/pertag)
 * [push](https://github.com/djpohly/dwl/wiki/push)
-* [sticky](https://github.com/djpohly/dwl/wiki/sticky)
 * [rotatetags](https://github.com/djpohly/dwl/wiki/rotatetags)
 * [shiftview](https://github.com/djpohly/dwl/wiki/shiftview)
 * [singletagset](https://github.com/djpohly/dwl/wiki/singletagset)
-* [pertag](https://github.com/djpohly/dwl/wiki/pertag)
+* [sticky](https://github.com/djpohly/dwl/wiki/sticky)
+* [title-change-urgent](https://github.com/djpohly/dwl/wiki/title-change-urgent)
 * [zoomswap](https://github.com/djpohly/dwl/wiki/zoomswap)
 
 
