@@ -51,7 +51,7 @@ Please ensure that the only changes in that branch are those needed for the patc
 * [shiftview](https://github.com/djpohly/dwl/wiki/shiftview)
 * [singletagset](https://github.com/djpohly/dwl/wiki/singletagset)
 * [sticky](https://github.com/djpohly/dwl/wiki/sticky)
-* [title-change-urgent](https://github.com/djpohly/dwl/wiki/title-change-urgent)
+* [title-change-urgent](https://github.com/djpohly/dwl/wiki/title%E2%80%90change%E2%80%90urgent)
 * [zoomswap](https://github.com/djpohly/dwl/wiki/zoomswap)
 
 
