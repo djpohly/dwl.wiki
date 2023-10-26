@@ -3,7 +3,7 @@ Terminals swallow windows that they are the parent of.
 
 foot is the terminal by default, you can change it in client rules in config.h. 
 
-2023-08-16 and 2023-10-26 versions are made to also work with x windows: https://github.com/djpohly/dwl/issues/331
+2023-08-16 and up are made to also work with x windows: https://github.com/djpohly/dwl/issues/331
 
 ### Download
 - [2023-10-26](https://github.com/djpohly/dwl/compare/main...youbitchoc:swallow.patch)
