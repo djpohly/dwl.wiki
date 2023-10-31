@@ -84,6 +84,7 @@
 * [swaycompat](https://github.com/djpohly/dwl/wiki/swaycompat)
 * [sway-pointer-constraints](https://github.com/djpohly/dwl/wiki/Sway-pointer-constraints)
 * [switchtotag](https://github.com/djpohly/dwl/wiki/switchtotag)
+* [title-change-urgent](https://github.com/djpohly/dwl/wiki/title%E2%80%90change%E2%80%90urgent)
 * [toggleKbLayout](https://github.com/djpohly/dwl/wiki/toggleKbLayout)
 * [toggleLayoutImmediately](https://github.com/djpohly/dwl/wiki/toggleLayoutImmediately)
 * [touchscreen](https://github.com/djpohly/dwl/wiki/touchscreen)
