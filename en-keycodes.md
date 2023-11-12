@@ -7,3 +7,4 @@ Always use the English keymap to get keycodes, so key bindings work even when us
 
 ### Authors
 - [dimkr](https://github.com/dimkr)
+- [Nikita Ivanov](https://github.com/NikitaIvanovV)
