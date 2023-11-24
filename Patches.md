@@ -70,6 +70,7 @@ Please ensure that the only changes in that branch are those needed for the patc
 * [kblayout](https://github.com/djpohly/dwl/wiki/kblayout)
 * [keychord](https://github.com/djpohly/dwl/wiki/keychord)
 * [keycodes](https://github.com/djpohly/dwl/wiki/keycodes)
+* [lockedkeys](https://github.com/djpohly/dwl/wiki/lockedkeys)
 * [naturalscrolltrackpad](https://github.com/djpohly/dwl/wiki/naturalscrolltrackpad)
 * [numlock](https://github.com/djpohly/dwl/wiki/numlock)
 * [primary-sel-off](https://github.com/djpohly/dwl/wiki/Primary-Selection)
