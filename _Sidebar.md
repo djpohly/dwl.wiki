@@ -83,6 +83,7 @@
 * [swallow](https://github.com/djpohly/dwl/wiki/swallow)
 * [swaycompat](https://github.com/djpohly/dwl/wiki/swaycompat)
 * [sway-pointer-constraints](https://github.com/djpohly/dwl/wiki/Sway-pointer-constraints)
+* [swapandfocusdir](https://github.com/djpohly/dwl/wiki/swapandfocusdir)
 * [switchtotag](https://github.com/djpohly/dwl/wiki/switchtotag)
 * [title-change-urgent](https://github.com/djpohly/dwl/wiki/title%E2%80%90change%E2%80%90urgent)
 * [toggleKbLayout](https://github.com/djpohly/dwl/wiki/toggleKbLayout)
