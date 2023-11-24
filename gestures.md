@@ -1,7 +1,7 @@
 ### Description
 Add swipe gestures to trigger functions, similar to [libinput-gestures](https://github.com/bulletmark/libinput-gestures/tree/master). It supports the following gestures: `SWIPE_UP`, `SWIPE_DOWN`, `SWIPE_LEFT` and `SWIPE_RIGHT`
 
-```
+```c
 static const Gesture gestures[] = {
   { SWIPE_LEFT, shiftview, { .i = 1 } },
   { SWIPE_RIGHT, shiftview, { .i = -1 } },
