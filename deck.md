@@ -29,7 +29,7 @@ Deck :
 ```
 
 ### Download
-- [2023-07-09](https://github.com/djpohly/dwl/compare/main...PalanixYT:deck.patch)
+- [2023-07-09](https://github.com/djpohly/dwl/commit/f0f2e5a5d333476b91cdb276187446e4b3c9954c.patch)
 
 ### Authors
 - [Palanix](https://github.com/PalanixYT)
